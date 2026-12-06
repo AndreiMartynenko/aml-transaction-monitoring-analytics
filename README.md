@@ -1,29 +1,91 @@
+
 # AML Transaction Monitoring & Typology Analysis
 
+## Project Status
+
+🚧 Under Development — December 2026
+
 ## Overview
-An end-to-end Anti-Money Laundering (AML) transaction monitoring and risk analysis project built using **PostgreSQL** and **Python**. The goal of this repository is to simulate real-world financial crime compliance workflows: profiling raw payment data, designing rule-based detection queries for known money-laundering typologies, tuning alert thresholds to reduce false positives, and building an explainable risk-scoring pipeline.
+
+An end-to-end Financial Crime Analytics project focused on
+Anti-Money Laundering (AML) transaction monitoring, suspicious
+activity detection and money laundering typology analysis.
+
+The project simulates real-world banking and financial crime
+compliance workflows using synthetic multi-bank transaction data.
+
+## Business Objectives
+
+- Profile and validate financial transaction data.
+- Identify potentially suspicious transaction patterns.
+- Develop SQL-based transaction monitoring rules.
+- Analyse money laundering typologies.
+- Evaluate detection effectiveness and false positives.
+- Calibrate transaction monitoring thresholds.
+- Develop an explainable risk-scoring framework.
+- Visualise financial crime risk through interactive dashboards.
 
 ## Dataset
-* **Source:** IBM Transactions for Anti-Money Laundering (AML) (`HI-Small_Trans.csv`)
-* **Scope:** Synthetic multi-bank transaction logs including timestamps, sender/receiver accounts, payment formats (`ACH`, `Wire`, `Cheque`, `Bitcoin`, `Credit Card`), cross-currency conversions, and ground-truth `Is Laundering` labels (used strictly for post-rule validation).
+
+- Source: IBM Transactions for Anti-Money Laundering (AML)
+- Dataset: `HI-Small_Trans.csv`
+- Data type: Synthetic multi-bank transactions
+- Ground truth: `Is Laundering`
+
+Ground-truth labels will be excluded from detection rule
+inputs and used for subsequent evaluation.
+
+## Technology Stack
+
+| Technology | Purpose |
+|---|---|
+| PostgreSQL | Database management |
+| SQL | Transaction monitoring and data analysis |
+| Python | Advanced financial crime analytics |
+| pandas | Data processing and transformation |
+| Jupyter | Exploratory data analysis |
+| Power BI | Risk reporting and visualisation |
+| VS Code | Development environment |
+| Git & GitHub | Version control and documentation |
+
+## AML Typologies
+
+- High-value transactions
+- Structuring
+- Rapid movement of funds
+- Fan-in and fan-out activity
+- Circular transactions
+- Unusual transaction frequency
+- Cross-currency activity
+- Layering
 
 ## Project Roadmap
-- [x] **Phase 1: Environment & Data Ingestion** — Load transaction logs into PostgreSQL and validate schema/data integrity.
-- [ ] **Phase 2: Exploratory Data Profiling (SQL)** — Analyze transaction volumes, channel distributions, currency mismatches, and baseline risk exposure.
-- [ ] **Phase 3: Rule-Based Typology Detection (SQL)** — Write modular queries to detect key laundering patterns:
-  - *Structuring / Fan-Out:* High-frequency outbound transfers to multiple distinct beneficiaries.
-  - *Collection / Fan-In:* Rapid consolidation of funds from unrelated senders.
-  - *Rapid Pass-Through (Layering):* Inflow-to-outflow velocity anomalies within short time windows.
-  - *Round-Tripping:* Circular fund flows across linked accounts.
-- [ ] **Phase 4: Threshold Tuning & Precision/Recall Evaluation** — Benchmark SQL rules against ground-truth flags to quantify false-positive reduction.
-- [ ] **Phase 5: Behavioral Feature Engineering & Explainable ML (Python)** — Build account-level velocity features in `pandas`, train a classification model (`scikit-learn` / `XGBoost`), and generate investigator-ready risk explanations (`SHAP`).
 
-## Repository Structure
-```text
-├── sql/
-│   ├── 01_data_profiling.sql       # Volume, payment format, and currency mismatch checks
-│   └── 02_typology_rules.sql       # Rule-based AML detection queries (in progress)
-├── python/                         # Feature engineering and risk scoring scripts (upcoming)
-├── notes/
-│   └── investigation_log.md        # Observations, query bottlenecks, and threshold tuning notes
-└── README.md
+- [ ] 01. Project initiation
+- [ ] 02. Dataset exploration
+- [ ] 03. Database architecture
+- [ ] 04. Data ingestion
+- [ ] 05. Data quality assessment
+- [ ] 06. Exploratory SQL analysis
+- [ ] 07. AML transaction monitoring
+- [ ] 08. Python analytics
+- [ ] 09. Power BI reporting
+- [ ] 10. Portfolio finalisation
+
+## Expected Deliverables
+
+- Structured PostgreSQL database
+- SQL transaction monitoring rules
+- Python analytical pipeline
+- Detection effectiveness evaluation
+- Financial crime risk dashboard
+- Technical and business documentation
+
+## Disclaimer
+
+This project uses synthetic financial transaction data for
+educational and portfolio purposes.
+
+Transaction monitoring alerts represent indicators of
+potential financial crime risk and do not constitute
+proof of money laundering.
