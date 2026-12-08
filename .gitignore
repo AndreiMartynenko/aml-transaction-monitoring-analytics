@@ -1,0 +1,17 @@
+# Datasets
+data/raw/*
+data/processed/*
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# Credentials
+.env
+
+# IDE configuration
+.idea/
+
+# macOS
+.DS_Store
