@@ -61,8 +61,8 @@ inputs and used for subsequent evaluation.
 
 ## Project Roadmap
 
-- [ ] 01. Project initiation DONE?
-- [ ] 02. Dataset exploration Writing queries?
+- [ ] 01. Project initiation 
+- [ ] 02. Dataset exploration 
 - [ ] 03. Database architecture
 - [ ] 04. Data ingestion
 - [ ] 05. Data quality assessment
